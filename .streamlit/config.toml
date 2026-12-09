@@ -1,0 +1,27 @@
+[theme]
+baseRadius = "16px"
+buttonRadius = "14px"
+paddingTop = "1.5rem"
+paddingBottom = "2.5rem"
+font = "'Plus Jakarta Sans':https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap"
+codeFont = "'JetBrains Mono':https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500&display=swap"
+
+[theme.light]
+primaryColor = "#A85E6B"
+backgroundColor = "#F8F3EE"
+secondaryBackgroundColor = "#E9DDD2"
+textColor = "#3F3432"
+borderColor = "#DCCBC1"
+codeBackgroundColor = "#F2EAE2"
+codeTextColor = "#3F3432"
+linkColor = "#9F5961"
+
+[theme.dark]
+primaryColor = "#B86F7D"
+backgroundColor = "#191414"
+secondaryBackgroundColor = "#2E2424"
+textColor = "#F4ECE6"
+borderColor = "#4A3B38"
+codeBackgroundColor = "#231C1C"
+codeTextColor = "#F4ECE6"
+linkColor = "#D6A0AC"

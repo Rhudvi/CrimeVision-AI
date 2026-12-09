@@ -1,0 +1,10 @@
+2026-11-14T02:11:04Z host=ws-fin-042.corp.example service=sshd[4812] event=AUTH_FAIL user=j.miller src_ip=203.0.113.42 port=51920 reason="Invalid password"
+2026-11-14T02:11:19Z host=ws-fin-042.corp.example service=sshd[4812] event=AUTH_FAIL user=j.miller src_ip=203.0.113.42 port=51924 reason="Invalid password"
+2026-11-14T02:11:33Z host=ws-fin-042.corp.example service=sshd[4812] event=AUTH_FAIL user=admin src_ip=203.0.113.42 port=51931 reason="Invalid user"
+2026-11-14T02:11:48Z host=ws-fin-042.corp.example service=sshd[4812] event=AUTH_FAIL user=j.miller src_ip=203.0.113.42 port=51940 reason="Invalid password"
+2026-11-14T02:12:05Z host=ws-fin-042.corp.example service=sshd[4812] event=AUTH_FAIL user=j.miller src_ip=203.0.113.42 port=51947 reason="Invalid password"
+2026-11-14T02:13:12Z host=ws-fin-042.corp.example service=sshd[4899] event=AUTH_SUCCESS user=j.miller src_ip=203.0.113.42 port=52014 method=password note="Login outside normal business hours from unrecognized external IP"
+2026-11-14T02:14:08Z host=ws-fin-042.corp.example service=auditd[1024] event=PROCESS_EXEC user=j.miller pid=7734 parent=bash cmd="/tmp/.cache_upd/sys_helper_x64 --silent" sha256=e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+2026-11-14T02:14:15Z host=ws-fin-042.corp.example service=edr-agent[910] event=SUSPICIOUS_BINARY user=j.miller pid=7734 path="/tmp/.cache_upd/sys_helper_x64" reason="Unsigned executable launched from hidden temporary directory"
+2026-11-14T02:14:29Z host=ws-fin-042.corp.example service=netfilter[330] event=OUTBOUND_CONN pid=7734 process="sys_helper_x64" src_ip=10.20.4.15 src_port=49812 dst_ip=198.51.100.77 dst_port=8443 proto=TCP bytes_sent=184320 action=ALLOWED
+2026-11-14T02:15:02Z host=ws-fin-042.corp.example service=netfilter[330] event=OUTBOUND_CONN pid=7734 process="sys_helper_x64" src_ip=10.20.4.15 src_port=49818 dst_ip=198.51.100.77 dst_port=8443 proto=TCP bytes_sent=512040 action=ALLOWED
