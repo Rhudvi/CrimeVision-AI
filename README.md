@@ -12,6 +12,11 @@
 
 ## 2. Problem Statement
 
+# CrimeVision AI
+
+> **Turning fragmented cyber evidence into structured investigative insight.**
+
+[🚀 Live Demo](https://crimevision-ai-kanju7ekdjme8l4zimyw6x.streamlit.app/)
 During initial incident triage, responders often receive fragmented evidence across multiple formats: screenshots of alerts or suspicious terminals, raw `.txt` authentication/EDR/firewall logs, and brief human descriptions. Manually correlating timestamps, IP addresses, process executions, and visual clues across these sources takes valuable time. CrimeVision AI demonstrates how a multimodal LLM can perform rapid, unified first-pass triage in a simple local interface.
 
 ---
